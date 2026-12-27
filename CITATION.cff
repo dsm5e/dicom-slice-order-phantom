@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use the synthetic DICOM data, please cite this dataset."
+type: dataset
+title: "A synthetic 33-slice CT phantom for testing DICOM slice ordering and multiplanar reconstruction"
+authors:
+  - name: "VVL MEDICAL LLC"
+version: "1.0.0"
+date-released: 2026-12-27
+doi: "10.5281/zenodo.25697384"
+url: "https://zenodo.org/records/25697384"
+repository-code: "https://github.com/dsm5e/dicom-slice-order-phantom"
+license: CC-BY-4.0
+keywords:
+  - DICOM
+  - computed tomography
+  - medical imaging
+  - synthetic data
+  - multiplanar reconstruction

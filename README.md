@@ -36,6 +36,12 @@ On Linux you can use `sha256sum -c SHA256SUMS`. To regenerate the data run `pyth
 
 The Ossidex team at VVL MEDICAL LLC created this example. See the [DICOM image plane specification](https://dicom.nema.org/medical/dicom/2023a/output/chtml/part03/sect_C.7.6.2.html) for the coordinate convention.
 
+## Cite the dataset
+
+VVL MEDICAL LLC (2026). *A synthetic 33-slice CT phantom for testing DICOM slice ordering and multiplanar reconstruction* (Version 1.0.0). Zenodo. [https://doi.org/10.5281/zenodo.25697384](https://doi.org/10.5281/zenodo.25697384)
+
+The [archived dataset](https://zenodo.org/records/25697384) includes the ZIP, single image, expected values, checksums and illustration. The [v1.0.0 release](https://github.com/dsm5e/dicom-slice-order-phantom/releases/tag/v1.0.0) preserves the corresponding generator and notebook.
+
 ## Reuse
 
 Synthetic data, educational text and illustration are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Python and notebook code use the MIT license. See [LICENSE](LICENSE) for scope and attribution.
