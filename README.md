@@ -8,6 +8,8 @@ Open the ZIP in a viewer that supports archives, or extract it and select the wh
 
 ![Synthetic axial and coronal sections through the same sphere and cylinder](sections.png)
 
+[Run the exercise in Google Colab](https://colab.research.google.com/github/dsm5e/dicom-slice-order-phantom/blob/main/slice-order.ipynb) or [view the completed notebook](slice-order.ipynb). The plots show two independent errors. Sorting by filename reverses the marker sequence. Ignoring slice spacing makes a round object look flat. The notebook reads the two verified example files from Zenodo if local copies are missing. It installs missing Python packages in the current kernel.
+
 ## What to check
 
 | Check | Expected result |
