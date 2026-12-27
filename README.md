@@ -2,9 +2,13 @@
 
 Can your viewer reconstruct a volume when the filenames run backwards? This tiny synthetic CT series lets you check slice order, pixel spacing and multiplanar views without patient data.
 
+**[Open the 33-slice CT in Ossidex](https://ossidex.com/dicom-viewer?sample=slice-order&utm_source=github&utm_medium=referral&utm_campaign=slice_order)**
+
+The browser opens image 17 of 33. Select **MPR** and look at the coronal view. The sphere should stay round and the cylinder should form a vertical bar.
+
 [Download the 33-slice ZIP](https://raw.githubusercontent.com/dsm5e/dicom-slice-order-phantom/main/geometry-v1.zip) · [One DICOM image](https://raw.githubusercontent.com/dsm5e/dicom-slice-order-phantom/main/center.dcm) · [Expected values](expected.csv) · [Python exercise](slice-order.ipynb)
 
-Open the ZIP in a viewer that supports archives, or extract it and select the whole series folder. You can try the [Ossidex browser viewer](https://ossidex.com/dicom-viewer) or another compatible viewer. Open the single image separately. It duplicates the middle instance in the ZIP.
+To test another viewer, open the ZIP directly or extract it and select the whole series folder. Open the single image separately. It duplicates the middle instance in the ZIP.
 
 ![Synthetic axial and coronal sections through the same sphere and cylinder](sections.png)
 
