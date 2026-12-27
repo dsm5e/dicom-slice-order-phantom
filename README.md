@@ -38,6 +38,12 @@ On Linux you can use `sha256sum -c SHA256SUMS`. To regenerate the data run `pyth
 
 The Ossidex team at VVL MEDICAL LLC created this example. See the [DICOM image plane specification](https://dicom.nema.org/medical/dicom/2023a/output/chtml/part03/sect_C.7.6.2.html) for the coordinate convention.
 
+## Try the same test with tables
+
+Use the [33-row reference table on Hugging Face](https://huggingface.co/datasets/fastapps/dicom-slice-order-phantom) to check a loader, or try [528 different pairs of slices on Kaggle](https://www.kaggle.com/datasets/fastappsd/dicom-slice-ordering-in-528-synthetic-ct-pairs). For each pair, predict which image is lower in patient coordinates. Compare your answers by pair ID. The expected signed distance is the position of B minus the position of A.
+
+To reproduce the three CSV files, run `python3 make_pairs.py exercise` with the dependencies above. This creates a new directory. All pairs come from a single volume and reuse the same slices. A random train/test split would leak information.
+
 ## Cite the dataset
 
 VVL MEDICAL LLC (2026). *A synthetic 33-slice CT phantom for testing DICOM slice ordering and multiplanar reconstruction* (Version 1.0.0). Zenodo. [https://doi.org/10.5281/zenodo.25697384](https://doi.org/10.5281/zenodo.25697384)
